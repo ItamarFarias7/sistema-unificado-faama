@@ -1,0 +1,130 @@
+/* style-index */
+/* Global */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #404040;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  background-color: #f4f5f7;
+}
+
+img {
+  width: 8rem;
+}
+
+p {
+  font-size: 1.6rem;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #0000CD;
+  padding: 0.4rem 0.8rem;
+}
+
+.cabecalho h1 {
+  position: relative;
+  text-align: center;
+  margin: 0;
+  color: #fff;
+  font-size: 2.9rem;
+}
+
+.cabecalho small {
+  font-size: 2rem;
+}
+
+/* Container */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3rem;
+  width: 100%;
+  padding: 2rem;
+  margin: 0.7rem auto;
+  border-radius: 1rem;
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.15);
+  background-color: #f4f5f6;
+}
+
+.grupo-icones {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.texto-sobre {
+  text-align: center;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.item-icone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: 14rem;
+}
+
+.item-icone h3 {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #404040;
+  margin: 0;
+}
+
+/* Seções  */
+.links {
+  transition: all 0.5s ease;
+  background-blend-mode: multiply;
+  display: inline-block;
+
+}
+
+.links:link,
+.links:visited {
+  color: transparent;
+}
+
+.links:hover,
+.links:active {
+  transform: translateY(0.2rem);
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.15);
+}
+
+.logo-faama {
+  position: fixed;
+  right: 0.9rem;
+  bottom: 0.8rem;
+  width: 8%;
+}
+
+.logo-faama:hover {
+  transform: translate(0.2rem, 0.2rem);
+  transition: all 0.5s ease;
+}

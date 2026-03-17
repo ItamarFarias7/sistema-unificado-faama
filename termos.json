@@ -1,0 +1,74 @@
+[
+  {
+    "termo": "AVA",
+    "definicao": "Ambiente Virtual de Aprendizagem. Plataforma online onde ficam as aulas, notas e materiais didáticos."
+  },
+  {
+    "termo": "TCC",
+    "definicao": "Trabalho de Conclusão de Curso. Pesquisa final obrigatória para obtenção do diploma de graduação."
+  },
+  {
+    "termo": "CPA",
+    "definicao": "Comissão Própria de Avaliação. Responsável por coordenar os processos de autoavaliação da instituição."
+  },
+  {
+    "termo": "Acervo acadêmico",
+    "definicao": "O conjunto de documentos produzidos e recebidos por instituições públicas ou privadas que ofertam educação superior, pertencentes ao sistema federal de ensino, referentes à vida acadêmica dos estudantes e necessários para comprovar seus estudos."
+  },
+  {
+    "termo": "Acessibilidade",
+    "definicao": "Possibilidade e condição de alcance para utilização, com segurança e autonomia, de espaços, mobiliários, equipamentos urbanos, edificações, transportes, informação e comunicação, inclusive seus sistemas e tecnologias, bem como de outros serviços e instalações abertos ao público, por pessoa com deficiência ou com mobilidade reduzida."
+  },
+  {
+    "termo": "Acesso físico na IES",
+    "definicao": "Garantia dada pela IES para que os discentes possam acessar ao conteúdo do acervo virtual, inclusive nas próprias instalações da instituição. [cite: 1668] Deve ter todas as condições para isso, desde local físico, passando pelo equipamento de informática, até a rede cabeada e wireless."
+  },
+  {
+    "termo": "Ações afirmativas",
+    "definicao": "Políticas focais que alocam recursos em benefício de pessoas pertencentes a grupos discriminados e vitimados pela exclusão socioeconômica no passado ou no presente."
+  },
+  {
+    "termo": "Ambiente Virtual de Aprendizagem (AVA)",
+    "definicao": "Sistema computacional que integra funcionalidades e ferramentas as quais possibilitam a construção de um processo de ensino-aprendizagem interativo, on-line, acessado por navegadores na internet ou em redes locais."
+  },
+  {
+    "termo": "Apoio Psicopedagógico",
+    "definicao": "Serviço de atendimento e acompanhamento de discentes com o objetivo de orientar em suas dificuldades, sejam elas acadêmicas ou de relacionamento interpessoal, que estejam dificultando ou impossibilitando o seu processo de ensino-aprendizagem, seu desenvolvimento pessoal ou profissional."
+  },
+  {
+    "termo": "Atendimento Educacional Especializado (AEE)",
+    "definicao": "Serviço da educação especial que identifica, elabora, e organiza recursos pedagógicos e de acessibilidade, que eliminem as barreiras para a plena participação dos alunos, considerando suas necessidades específicas."
+  },
+  {
+    "termo": "Autoavaliação Institucional",
+    "definicao": "Processo que avalia uma instituição, um programa ou um desempenho, utilizando critérios estabelecidos e coerentes com o objetivo da avaliação. [cite: 1833] Tem como objetivos produzir conhecimentos, refletir sobre as atividades cumpridas pela instituição, identificar as causas dos seus problemas, aumentar a consciência pedagógica e prestar contas à sociedade."
+  },
+  {
+    "termo": "Comissão Própria de Avaliação (CPA)",
+    "definicao": "Comissão instituída no âmbito da IES, responsável pela condução dos processos de avaliação internos da instituição, de sistematização e de prestação das informações solicitadas pelo Inep."
+  },
+  {
+    "termo": "Docente",
+    "definicao": "Na modalidade presencial: conjunto de professores com formação mínima em nível de especialização, vinculados à IES, que desenvolvam atividades de ensino na graduação. Na modalidade a distância: profissionais vinculados à IES com funções que envolvam o conhecimento do conteúdo, avaliação, interação e mediação pedagógica."
+  },
+  {
+    "termo": "Egresso",
+    "definicao": "Para efeito da avaliação externa, entende-se como egresso o aluno que concluiu um curso ou nível de ensino, tendo ele prosseguido seus estudos em um nível posterior ou ingressado no mercado de trabalho."
+  },
+  {
+    "termo": "Extensão",
+    "definicao": "Processo interdisciplinar educativo que promove a interação entre IES e outros setores da sociedade, aplicando o desenvolvimento científico e tecnológico junto aos agentes do meio externo."
+  },
+  {
+    "termo": "Inclusão",
+    "definicao": "Ações que visam a incluir os discentes nas atividades institucionais, objetivando oportunidades iguais de acesso e permanência, considerando-se não só a existência de deficiências, mas também diferenças de classe social, gênero, idade e origem étnica."
+  },
+  {
+    "termo": "Núcleo Docente Estruturante (NDE)",
+    "definicao": "Constitui-se de um grupo de docentes, com atribuições acadêmicas de acompanhamento, atuante no processo de concepção, consolidação e contínua atualização do projeto pedagógico do curso."
+  },
+  {
+    "termo": "Projeto Pedagógico de Curso (PPC)",
+    "definicao": "Documento que representa o planejamento e organização do curso, sendo insumo formal e estruturante da oferta de serviço de ensino."
+  }
+]
